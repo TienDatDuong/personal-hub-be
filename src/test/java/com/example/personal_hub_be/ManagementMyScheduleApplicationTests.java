@@ -1,4 +1,4 @@
-package com.example.management_my_schedule;
+package com.example.personal_hub_be;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
